@@ -1,30 +1,28 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google"
-
 import "@workspace/ui/globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@workspace/ui/lib/utils";
+import "@fontsource-variable/inter"
+import "@fontsource-variable/fraunces"
+import "@fontsource-variable/fraunces/wght-italic.css"
+import { brandName, description } from "@/lib/identity"
+import "@fontsource/ibm-plex-mono/500.css"
+import "maplibre-gl/dist/maplibre-gl.css"
+import "./storefront.css"
 
-const inter = Inter({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-})
-
+const title = brandName + " · Capitol Hill, Seattle"
+export const metadata = {
+  title,
+  description,
+  applicationName: brandName,
+  openGraph: { title, description, siteName: brandName, type: "website" },
+  twitter: { card: "summary", title, description },
+}
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode
-}>) {
+}) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", inter.variable)}
-    >
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   )
 }

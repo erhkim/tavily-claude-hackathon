@@ -1,0 +1,66 @@
+{
+  "john": {
+    "status": "completed",
+    "report": {
+      "summary": "The listing describes a remodeled restaurant with a patio. In April 2026, Capitol Hill Seattle reported the former Queen Sheba building was being torn down.",
+      "findings": [
+        {
+          "claim": "CHS reported the restaurant’s permanent closure on September 20, 2024. A statement explaining the closure from the operator was not found.",
+          "url": "https://www.capitolhillseattle.com/2024/09/goodbye-to-capitol-hills-queen-sheba"
+        },
+        {
+          "claim": "The property owner, Dru Agarwal, told CHS in September 2024 that the owners would rehab the building and seek a new restaurant operator, and CHS noted refilling the space could take time.",
+          "url": "https://www.capitolhillseattle.com/2024/09/goodbye-to-capitol-hills-queen-sheba"
+        },
+        {
+          "claim": "CHS reported in April 2026 that Seattle's vacant building monitoring program, fires, complaints, and violations would lead to demolition of the former Queen Sheba building, though completion versus approval was not confirmed.",
+          "url": "https://www.capitolhillseattle.com/2026/04/after-break-ins-and-fires-the-old-queen-sheba-house-across-from-capitol-hill-station-is-being-torn-down"
+        }
+      ],
+      "question": "Can you show me the current site and confirm what space, if any, is still being offered?"
+    }
+  },
+  "theater": {
+    "status": "completed",
+    "report": {
+      "summary": "A permit advising company filed an application to convert the former Rite Aid into a McDonald’s, according to The Seattle Times. An application alone does not establish a signed lease.",
+      "findings": [
+        {
+          "claim": "Seattle Medium reported in December 2023 that the Capitol Hill Rite Aid was closing, with the store preparing to close that week, and the report says the exact reasons for the closure were not disclosed.",
+          "url": "https://seattlemedium.com/seattle-rite-aid-in-capitol-hill-to-close"
+        },
+        {
+          "claim": "The Spectator's April 15, 2026 coverage describes the building as a historic Broadway Theater site slated for a McDonald's conversion, with no documented approval or opening confirmed.",
+          "url": "https://seattlespectator.com/2026/04/15/zoned-out-mcdonalds-to-overtake-historic-broadway-theater-building"
+        }
+      ],
+      "question": "Is the landlord still taking offers, and who controls the conversion plans?"
+    }
+  },
+  "mercer": {
+    "status": "completed",
+    "report": {
+      "summary": "A brochure markets a 4,987 sq ft restaurant, but later sources describe two suites and a planned fitness studio. Ask for a current floor plan before budgeting for the full space.",
+      "tenants": [
+        {
+          "name": "Salus Hospitality",
+          "dates": "Dates unknown",
+          "event": "Leased space at sale",
+          "detail": "A Colliers offering flyer described the commercial space as fully leased to Salus Hospitality under a personal guarantee. Its current status is unknown.",
+          "url": "https://cbaimage.commercialmls.com/content/upload/photos/pdf/FS/62a7a19b96e5e100011c4267_fredonia_flyer.pdf"
+        }
+      ],
+      "findings": [
+        {
+          "claim": "As of December 3, 2026, PropertyShark listed only Suite A, 1,752 SF at $40/SF/yr NNN, while the building size remains 4,987 SF.",
+          "url": "https://www.propertyshark.com/cre/commercial-property/us/wa/seattle/fredonia"
+        },
+        {
+          "claim": "An August 2025 story reported the former 5,000 SF tavern was being split into two suites, which conflicts with the flier's single turn-key restaurant pitch.",
+          "url": "https://www.capitolhillseattle.com/2026/09/after-modern-split-capitol-hill-corner-home-to-old-time-canterbury-tavern-readied-for-moov-movement-and-fitness-studio"
+        }
+      ],
+      "question": "Does the 1,752 SF Suite A correspond to the full storefront in the flier, and is the second suite under a signed lease or permit for MOOV?"
+    }
+  }
+}

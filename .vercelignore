@@ -1,0 +1,9 @@
+.env*
+**/.env*
+.agents
+.claude
+supabase/.temp
+**/.next
+**/node_modules
+**/.turbo
+apps/web/.vercel

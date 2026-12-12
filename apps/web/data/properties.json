@@ -1,0 +1,230 @@
+[
+  {
+    "id": "john",
+    "address": "916 E John St",
+    "lng": -122.3202,
+    "lat": 47.61985,
+    "type": "Restaurant",
+    "size": 1876,
+    "url": "https://www.propertyshark.com/cre/commercial-property/us/wa/seattle/916-e-john-st",
+    "photoSource": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2026/04/ulykho085bkpr9ma00om.jpg?resize=584%2C438&ssl=1",
+    "flag": true,
+    "headline": "Demolition reported after listing",
+    "detail": "The listing describes a remodeled restaurant with a patio. In April 2026, Capitol Hill Seattle reported the former Queen Sheba building was being torn down.",
+    "question": "Can you show me the current site and confirm what space, if any, is still being offered?",
+    "evidence": "https://www.capitolhillseattle.com/2026/04/after-break-ins-and-fires-the-old-queen-sheba-house-across-from-capitol-hill-station-is-being-torn-down",
+    "tenants": [
+      {
+        "name": "Queen Sheba",
+        "dates": "By 2002 – 2024",
+        "event": "Closed",
+        "detail": "This Ethiopian restaurant changed family ownership in 2023 and closed in September 2024. The demolition report came later and does not explain the closure.",
+        "url": "https://www.capitolhillseattle.com/2024/09/goodbye-to-capitol-hills-queen-sheba"
+      },
+      {
+        "name": "Zula Restaurant",
+        "dates": "Dates unknown",
+        "event": "Prior tenant",
+        "detail": "Seattle’s historic building inventory associates Zula with this address. The opening date and reason for leaving remain unclear.",
+        "url": "https://web.seattle.gov/dpd/historicalsite/QueryResult.aspx?ID=2147011899"
+      }
+    ]
+  },
+  {
+    "id": "theater",
+    "address": "201 Broadway E",
+    "lng": -122.32113,
+    "lat": 47.62022,
+    "type": "Retail",
+    "size": 7200,
+    "url": "https://properties.zoomprospector.com/washington/property/201-Broadway-Ave-E-Seattle-Washington/DB2983F0-3C66-4E9D-917D-D79AA6F4CB0B",
+    "photoSource": "https://images.seattletimes.com/wp-content/uploads/2026/02/02242026_Capitol-Hill-McDonalds_102548.jpg?d=780x585",
+    "flag": true,
+    "headline": "A competing plan for the theater",
+    "detail": "A permit advising company filed an application to convert the former Rite Aid into a McDonald’s, according to The Seattle Times. An application alone does not establish a signed lease.",
+    "question": "Is the landlord still taking offers, and who controls the conversion plans?",
+    "evidence": "https://www.seattletimes.com/business/real-estate/mcdonalds-may-be-coming-to-seattles-capitol-hill",
+    "tenants": [
+      {
+        "name": "Rite Aid",
+        "dates": "1990 – 2023",
+        "event": "Closed",
+        "detail": "The chain converted the theater into a drugstore. The store closed in December 2023 during a wider bankruptcy restructuring.",
+        "url": "https://www.capitolhillseattle.com/2023/12/as-drugstore-bankruptcy-woes-continue-broadway-rite-aid-joins-bartell-drugs-in-exit-from-capitol-hill"
+      },
+      {
+        "name": "Broadway Theatre",
+        "dates": "1911 – 1990",
+        "event": "Converted",
+        "detail": "Opened as the Society Theatre and renamed in 1921. The marquee and facade survived the conversion to retail.",
+        "url": "https://cinematreasures.org/theaters/11447"
+      }
+    ]
+  },
+  {
+    "id": "pine",
+    "address": "401 E Pine St",
+    "lng": -122.3261,
+    "lat": 47.6153,
+    "type": "Retail",
+    "size": 3210,
+    "url": "https://properties.zoomprospector.com/washington/property/401-E-Pine-St-Seattle-Washington/35CFF0A9-44E9-4A8D-8F8C-144270AF8851",
+    "photoSource": "https://www.bludot.com/cdn/shop/files/seattle.webp?v=1743702453&width=750",
+    "flag": true,
+    "headline": "Two different floor areas",
+    "detail": "The listing offers 3,210 sq ft. Seattle magazine documented a 5,800 sq ft Blu Dot store here. A shared address can hide a change in suite boundaries.",
+    "question": "Can you mark the advertised unit on the current floor plan?",
+    "evidence": "https://seattlemag.com/furniture-chain-blu-dot-finds-home-seattle",
+    "tenants": [
+      {
+        "name": "Blu Dot",
+        "dates": "After Area 51",
+        "event": "Address match",
+        "detail": "The furniture company lists 401 E Pine as its Seattle store. Occupancy of the advertised portion is unconfirmed.",
+        "url": "https://www.bludot.com/pages/seattle"
+      },
+      {
+        "name": "Area 51",
+        "dates": "1999 – at least 2016",
+        "event": "Reduced hours",
+        "detail": "CHS reported reduced hours ahead of a tenant change in the Colman Automotive Building. A reason for the eventual exit is unconfirmed.",
+        "url": "https://www.capitolhillseattle.com/2016/09/area-51-providing-excellent-window-shopping-for-17-years-cuts-back-prior-to-building-re-tenanting"
+      }
+    ]
+  },
+  {
+    "id": "mercer",
+    "address": "534 15th Ave E",
+    "lng": -122.31253,
+    "lat": 47.62362,
+    "type": "Restaurant",
+    "size": 4987,
+    "url": "https://cbaimage.commercialmls.com/content/upload/photos/pdf/FL/672e504d5b22a85f20eba355_fredonia_534_15th_ave_flier.pdf",
+    "photoSource": "https://www.capitolhillseattle.com/wp-content/uploads/2025/08/chs-1570-600x268.jpg",
+    "flag": true,
+    "headline": "A new use has been announced",
+    "detail": "A restaurant brochure advertises a fitted bar. In December 2026, Seattle Fitness Magazine reported a fitness studio planned for January 2027.",
+    "question": "Does the restaurant buildout still exist, and has another tenant signed?",
+    "evidence": "https://www.seafitmag.com/articles/moov-seattle-capitol-hill-canterbury-space",
+    "tenants": [
+      {
+        "name": "Meliora",
+        "dates": "2023 – 2024 report",
+        "event": "Temporary closure",
+        "detail": "CHS reported a temporary closure less than a year after opening. The exact end of its lease is unclear.",
+        "url": "https://www.capitolhillseattle.com/2024/02/where-the-canterbury-reigned-over-capitol-hill-for-a-half-century-meliora-faces-restart-after-less-than-a-year-of-business"
+      },
+      {
+        "name": "Canterbury Ale House",
+        "dates": "Until 2022",
+        "event": "Closed",
+        "detail": "The neighborhood pub operated for more than four decades. The available evidence does not establish a single cause of closure.",
+        "url": "https://www.seafitmag.com/articles/moov-seattle-capitol-hill-canterbury-space"
+      }
+    ]
+  },
+  {
+    "id": "fresh",
+    "address": "610 E Pike St",
+    "lng": -122.32417,
+    "lat": 47.61414,
+    "type": "Retail",
+    "size": 7700,
+    "url": "https://kidder.com/properties/single.html?listing=12182722&property=230060",
+    "photoSource": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2024/04/AmazonFreshClosing-6.jpg?resize=400%2C267&ssl=1",
+    "flag": false,
+    "headline": "The chain changed strategy",
+    "detail": "Amazon said it was prioritizing larger stores with a broader selection. This closure alone is weak evidence about neighborhood grocery demand.",
+    "question": "Which fixtures and parking rights from the former grocery are included?",
+    "evidence": "https://www.geekwire.com/2024/amazon-closing-smaller-fresh-grocery-store-in-seattle-as-it-focuses-on-expanded-format-stores",
+    "tenants": [
+      {
+        "name": "Amazon Fresh",
+        "dates": "2020 – 2024",
+        "event": "Closed",
+        "detail": "The first Amazon Go Grocery opened here in 2020 and later became Fresh. Amazon confirmed closure of the small-format store in 2024.",
+        "url": "https://www.geekwire.com/2024/amazon-closing-smaller-fresh-grocery-store-in-seattle-as-it-focuses-on-expanded-format-stores"
+      }
+    ]
+  },
+  {
+    "id": "evolve",
+    "address": "954 E Union St",
+    "lng": -122.31963,
+    "lat": 47.61299,
+    "type": "Restaurant",
+    "size": 2974,
+    "url": "https://properties.zoomprospector.com/cba/property/954-E-Union-St-Seattle-Washington/5B43CCD5-A8F0-4919-B862-6F36F17B60F4",
+    "photoSource": "https://img.zumpercdn.com/780283650/1280x960?auto=format",
+    "flag": false,
+    "headline": "The kitchen may need a buildout",
+    "detail": "The brochure describes potential for a Type I hood. It does not confirm an installed exhaust system. The floor can also be divided.",
+    "question": "What exhaust work is approved, and who pays for installation?",
+    "evidence": "https://properties.zoomprospector.com/cba/property/954-E-Union-St-Seattle-Washington/5B43CCD5-A8F0-4919-B862-6F36F17B60F4",
+    "tenants": []
+  },
+  {
+    "id": "patent",
+    "address": "523 Broadway E",
+    "lng": -122.32102,
+    "lat": 47.62341,
+    "type": "Retail",
+    "size": 1703,
+    "url": "https://properties.zoomprospector.com/cba/property/523-Broadway-E-Seattle-Washington/0B6AC17D-AA98-4B06-92FA-47DF94A3BAF6",
+    "photoSource": "https://i.apartmentguide.com/t_3x2_fixed_webp_w720/e4ef3bab1b4a2dd545e6cd501dff37f8",
+    "flag": false,
+    "headline": "Several tenants share this address",
+    "detail": "The listing names multiple businesses at the base of Patent 523. A search by street number alone can mix up their histories.",
+    "question": "Which suite has the roll-up door, and who occupied that specific unit?",
+    "evidence": "https://properties.zoomprospector.com/cba/property/523-Broadway-E-Seattle-Washington/0B6AC17D-AA98-4B06-92FA-47DF94A3BAF6",
+    "tenants": []
+  },
+  {
+    "id": "pike",
+    "address": "1017 E Pike St",
+    "lng": -122.31918,
+    "lat": 47.61403,
+    "type": "Retail",
+    "size": 2234,
+    "url": "https://cbaimage.commercialmls.com/content/upload/photos/pdf/FL/64b71f0641f99e0001b0ab6f_1017_e_pike_st_lease_brochure.pdf",
+    "photoSource": "https://s3-media0.fl.yelpcdn.com/bphoto/gGtcvuaAxlgWlTzr2RWe_A/l.jpg",
+    "flag": false,
+    "headline": "A boutique also appears here",
+    "detail": "A business directory lists Queertique at this address. The leasing brochure may cover a different period.",
+    "question": "What are the exact possession date and unit number?",
+    "evidence": "https://www.mapquest.com/us/washington/queertique-776991663",
+    "tenants": [
+      {
+        "name": "Queertique",
+        "dates": "Dates unknown",
+        "event": "Directory match",
+        "detail": "A directory places the boutique at this address. Its dates and current lease status are unverified.",
+        "url": "https://www.mapquest.com/us/washington/queertique-776991663"
+      }
+    ]
+  },
+  {
+    "id": "fifteenth",
+    "address": "340 15th Ave E",
+    "lng": -122.31258,
+    "lat": 47.62147,
+    "type": "Restaurant",
+    "size": 2666,
+    "url": "https://www.loopnet.com/Listing/340-15th-Ave-E-Seattle-WA/36377927",
+    "photoSource": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2026/10/Ruam2026-8.jpg?w=330&h=220&ssl=1",
+    "flag": true,
+    "headline": "A new restaurant opened here",
+    "detail": "A broker advertises an equipped restaurant. In November 2026, local reporting placed the newly opened RUAM at this address. Verify the exact unit before arranging a tour.",
+    "question": "Does the listed kitchen overlap with RUAM’s space?",
+    "evidence": "https://www.capitolhillseattle.com/2026/11/big-noodle-culture-ruam-brings-thai-bowls-noodles-and-new-energy-to-capitol-hills-15th-ave-e",
+    "tenants": [
+      {
+        "name": "RUAM",
+        "dates": "November 2026 report",
+        "event": "Opening reported",
+        "detail": "CHS reported a Thai noodle shop at this street address. Confirm which unit it occupies.",
+        "url": "https://www.capitolhillseattle.com/2026/11/big-noodle-culture-ruam-brings-thai-bowls-noodles-and-new-energy-to-capitol-hills-15th-ave-e"
+      }
+    ]
+  }
+]
