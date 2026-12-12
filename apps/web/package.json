@@ -12,9 +12,11 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.120",
     "@anthropic-ai/sdk": "^1.20.0",
     "@tavily/core": "^1.1.0",
     "@workspace/ui": "*",
+    "ai": "^7.1.5",
     "lucide-react": "^1.91.0",
     "next": "16.4.6",
     "next-themes": "^0.4.6",
