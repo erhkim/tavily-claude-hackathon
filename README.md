@@ -1,33 +1,23 @@
-# shadcn/ui monorepo template
+# Storefront Detective
 
-This is a Next.js monorepo template with shadcn/ui.
+Storefront Detective helps you check a storefront's history before you sign a lease in Seattle's Capitol Hill neighborhood.
 
-## Adding components
+[Open the report for 916 E John St](https://tavily-claude-hackathon.vercel.app/#case=john). The listing advertises a remodeled restaurant. In April 2026, [Capitol Hill Seattle reported the demolition](https://www.capitolhillseattle.com/2026/04/after-break-ins-and-fires-the-old-queen-sheba-house-across-from-capitol-hill-station-is-being-torn-down).
 
-To add components to your app, run the following command at the root of your `web` app:
+## Check a storefront
 
-```bash
-pnpm dlx shadcn@latest add button -c apps/web
-```
+1. Select **Analyze area** and draw a box on the map. Tavily searches lease ads. The app checks addresses against Seattle's records and saves matches in Supabase.
+2. Open a listing. Select **History** to see past tenants.
+3. Select **Analysis** to read Claude's summary of reported closures and unanswered questions. Check the citations under **Sources**.
 
-This will place the ui components in the `packages/ui/src/components` directory.
+Confirm availability with the broker.
 
-## Using components
+## Run locally
 
-To use the components in your app, import them from the `ui` package.
+Run these steps from the repository root with Node.js 22.12 or later.
 
-```tsx
-import { Button } from "@workspace/ui/components/button";
-```
-
-## Tavily search
-
-Set `TAVILY_API_KEY` in `apps/web/.env.local` and run `npm run dev` from the repository root. Keep this variable server-side.
-
-```sh
-curl http://localhost:3000/api/search \
-  -H 'Content-Type: application/json' \
-  -d '{"query":"Seattle City Council meeting calendar"}'
-```
-
-The endpoint accepts a trimmed query of 1–400 characters and returns up to five results with title, URL, content and score. Add access controls and rate limiting before public deployment because each successful search uses Tavily credits.
+1. Run `npm ci`.
+2. Set `TAVILY_API_KEY`, `ANTHROPIC_API_KEY`, `SUPABASE_URL`, and `SUPABASE_SECRET_KEY` in `apps/web/.env.local`. Keep the keys on the server.
+3. Apply the SQL files in [supabase/migrations](supabase/migrations) to your Supabase project in filename order.
+4. Run `node --env-file=apps/web/.env.local apps/web/scripts/seed.mjs` to load the sample listings.
+5. Run `npm run dev`. Open [Storefront Detective on localhost](http://localhost:3000).
